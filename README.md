@@ -86,7 +86,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [42 Domain Security](https://apis.io/security/42/42-domain-security/)
+- [42 Technologies Domain Security](https://apis.io/security/42/42-domain-security/)
 
 ## Where to find this API
 
@@ -101,18 +101,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 14.8** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 16.5** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 58.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 38.2 |
+| Access clarity | 48.9 |
 
-**Agent readiness 12.2** — agent-aware
+**Agent readiness 12.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -137,8 +137,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/42/](https://apis.io/providers/42/).
 
